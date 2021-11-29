@@ -50,7 +50,7 @@ You also need to select a Stock keeping unit (sku_id) which indicates DID number
 
 This is how this functionality looks in DIDWW user panel:
 
-![image](https://user-images.githubusercontent.com/120269/143880111-9e123a00-99b0-4ec6-b295-211388c4b0de.png)
+![image](https://user-images.githubusercontent.com/120269/143892525-f39554cc-8fa2-4aad-a9f3-6dc4b866e551.png)
 
 
 ```ruby
@@ -121,9 +121,9 @@ order.save
 *The Available DIDs feature also allows users to reserve selected numbers for 10 minutes providing the opportunity to check with the end-users which number they would like to order. Please note, that the time and reserved inventory size parameters can be adjusted upon request.*
 
 This is how this functionality looks in DIDWW user panel:
-![image](https://user-images.githubusercontent.com/120269/143880697-bcfd61ed-b906-43b9-8ead-566850fb2ad5.png)
+![image](https://user-images.githubusercontent.com/120269/143892545-969dd250-2b8f-4311-99f0-f2c32fe71179.png)
 
-![image](https://user-images.githubusercontent.com/120269/143879732-20a9b0d4-77f1-4abd-a36b-b54d75884430.png)
+![image](https://user-images.githubusercontent.com/120269/143892549-e0aec839-20f1-4dee-b0a3-da18517f582f.png)
 
 
 
