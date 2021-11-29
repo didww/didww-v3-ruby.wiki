@@ -71,7 +71,7 @@ order.items << DIDWW::ComplexObject::DidOrderItem.new(qty: 2, sku_id: sku_with_c
 order.save
 
 ```
-To check purchased numbers can filter DID numbers by order ID.
+To check purchased numbers you can filter DID numbers by order ID.
  ```ruby
 puts client.dids.where('order.id': order.id).to_a.map(&:number)
 # => ["44203769****", "44203769****"] 
