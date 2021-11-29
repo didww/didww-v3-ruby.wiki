@@ -158,7 +158,7 @@ That’s all you have to know to buy a phone number at DIDWW.
 Take a look at the full DIDWW API functionality implemented on an open source DEMO project
 https://github.com/didww/didww-v3-rails-sample.
 
-Shoot me at @Fedoronchuk, if you have any questions.
+Shoot me at [@Fedoronchuk](https://twitter.com/fedoronchuk), if you have any questions.
 
 
 
