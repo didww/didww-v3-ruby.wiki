@@ -1,5 +1,3 @@
-# Search for and buy DIDWW phone numbers with Ruby
-
 ### What you need to get started
 
 
