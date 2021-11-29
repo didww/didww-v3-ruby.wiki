@@ -142,7 +142,7 @@ Each reservation has its own `expire_at` timestamp
  => 2021-11-29 13:49:47.803 UTC 
 ```
 
-You can complete order as follows
+You can complete order as follows until reservation expiration
 
 ```ruby
 order = client.orders.new
